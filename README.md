@@ -2,32 +2,28 @@
 
 **Computer Science Graduate | Educator | Consultant**
 
-I'm passionate about cybersecurity, digital forensics and incident response (DFIR), and computer science research. I enjoy learning, sharing knowledge, and helping others understand technology.
+## My mission
+Protecting human privacy, digital identity and information security in the age of artificial intelligence through research, education and cybersecurity.
 
-## My focus
+I am developing practical expertise and sharing what I learn. My work focuses on protecting people, not building AI for its own sake.
 
-| Area | Explore |
+## My portfolio
+| Area | Repository |
 |---|---|
-| Cybersecurity | [Learning and practical security labs](https://github.com/KellyAyomide/cybersecurity-projects) |
-| DFIR | [Digital forensic exercises](https://github.com/KellyAyomide/dfir-lab) |
-| Research | [Research notes and experiments](https://github.com/KellyAyomide/computer-science-research) |
+| Privacy, identity and defensive security | [Cybersecurity projects](https://github.com/KellyAyomide/cybersecurity-projects) |
+| Evidence and incident response | [DFIR lab](https://github.com/KellyAyomide/dfir-lab) |
+| Privacy and security research | [Computer science research](https://github.com/KellyAyomide/computer-science-research) |
 
-## Education & consulting
-
-My interests include technology education, clear technical communication, practical learning and consulting. I am continuing to develop my expertise through hands-on exercises and research.
+## My challenge
+[Human Digital Protection — 100-day challenge](CHALLENGE.md) · [Progress tracker](PROGRESS.md) · [Publication guide](PUBLISHING.md)
 
 ## Certifications & training
-
-### Cybersecurity & IT
-
 | Credential | Provider | Completed |
 |---|---|---|
-| Google Cybersecurity Professional Certificate | Google / Coursera | Jun 2025  |
+| Google Cybersecurity Professional Certificate | Google / Coursera | Jun 2025 |
 | Pre Security Learning Path | TryHackMe | May 2026 |
 | Practical Help Desk (17 CEUs) | TCM Security | Jun 2025 |
 | Getting Started with Wireshark | Udemy | Jun 2025 |
 | Beginners Guide to Computer Repairs | Nigerian Youth Academy | Jun 2026 |
 
-
-
-*Learning, researching, teaching and building — one step at a time.*
+*Learn. Investigate. Educate. Protect.*
