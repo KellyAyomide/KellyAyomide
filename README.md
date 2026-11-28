@@ -22,7 +22,7 @@ My interests include technology education, clear technical communication, practi
 
 | Credential | Provider | Completed |
 |---|---|---|
-| Google Cybersecurity Professional Certificate | Google / Coursera | Jun 2025 (Credly badge: Apr 2026) |
+| Google Cybersecurity Professional Certificate | Google / Coursera | Jun 2025  |
 | Pre Security Learning Path | TryHackMe | May 2026 |
 | Practical Help Desk (17 CEUs) | TCM Security | Jun 2025 |
 | Getting Started with Wireshark | Udemy | Jun 2025 |
