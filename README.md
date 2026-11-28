@@ -1,17 +1,39 @@
 # Hi, I'm Kelly Ayomide
 
-Computer Science graduate exploring Cybersecurity, Digital Forensics & Incident Response (DFIR), and Computer Science Research.
+**Computer Science Graduate | Educator | Consultant**
 
-I'm building my skills through practical labs, reading and small research projects. This GitHub documents my learning journey.
+I'm passionate about cybersecurity, digital forensics and incident response (DFIR), and computer science research. I enjoy learning, sharing knowledge, and helping others understand technology.
 
 ## My focus
 
 | Area | Explore |
 |---|---|
-| Cybersecurity | [Learning and security labs](https://github.com/KellyAyomide/cybersecurity-projects) |
+| Cybersecurity | [Learning and practical security labs](https://github.com/KellyAyomide/cybersecurity-projects) |
 | DFIR | [Digital forensic exercises](https://github.com/KellyAyomide/dfir-lab) |
-| Research | [Notes and experiments](https://github.com/KellyAyomide/computer-science-research) |
+| Research | [Research notes and experiments](https://github.com/KellyAyomide/computer-science-research) |
 
-My goal is to understand how computer systems work, how to secure them, and how to investigate problems using evidence.
+## Education & consulting
 
-*Learning, researching and building — one project at a time.*
+My interests include technology education, clear technical communication, practical learning and consulting. I am continuing to develop my expertise through hands-on exercises and research.
+
+## Certifications & training
+
+### Cybersecurity & IT
+
+| Credential | Provider | Completed |
+|---|---|---|
+| Google Cybersecurity Professional Certificate | Google / Coursera | Jun 2025 (Credly badge: Apr 2026) |
+| Pre Security Learning Path | TryHackMe | May 2026 |
+| Practical Help Desk (17 CEUs) | TCM Security | Jun 2025 |
+| Getting Started with Wireshark | Udemy | Jun 2025 |
+| Beginners Guide to Computer Repairs | Nigerian Youth Academy | Jun 2026 |
+
+### Additional training
+
+| Credential | Provider | Completed |
+|---|---|---|
+| Video Editing 101 Using Adobe Premiere Pro | Nigerian Youth Academy | Jun 2026 |
+
+---
+
+*Learning, researching, teaching and building — one step at a time.*
