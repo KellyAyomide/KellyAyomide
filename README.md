@@ -28,12 +28,6 @@ My interests include technology education, clear technical communication, practi
 | Getting Started with Wireshark | Udemy | Jun 2025 |
 | Beginners Guide to Computer Repairs | Nigerian Youth Academy | Jun 2026 |
 
-### Additional training
 
-| Credential | Provider | Completed |
-|---|---|---|
-| Video Editing 101 Using Adobe Premiere Pro | Nigerian Youth Academy | Jun 2026 |
-
----
 
 *Learning, researching, teaching and building — one step at a time.*
