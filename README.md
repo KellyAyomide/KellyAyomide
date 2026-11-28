@@ -1,27 +1,17 @@
-# Kelly Ayomide
+# Hi, I'm Kelly Ayomide
 
-**Computer Science Graduate | Aspiring Researcher | Technology Developer**
+Computer Science graduate exploring Cybersecurity, Digital Forensics & Incident Response (DFIR), and Computer Science Research.
 
-Learning, researching and building practical solutions through computer science.
+I'm building my skills through practical labs, reading and small research projects. This GitHub documents my learning journey.
 
-## Research and development interests
+## My focus
 
-| Area | Repository |
+| Area | Explore |
 |---|---|
-| Computer science research | [Research laboratory](https://github.com/KellyAyomide/computer-science-research) |
-| Digital forensics | [DFIR laboratory](https://github.com/KellyAyomide/dfir-lab) |
-| Cybersecurity | [Security projects](https://github.com/KellyAyomide/cybersecurity-projects) |
-| Artificial intelligence | [AI laboratory](https://github.com/KellyAyomide/artificial-intelligence) |
-| Mobile development | [React Native projects](https://github.com/KellyAyomide/react-native-projects) |
-| Continuous learning | [Learning journal](https://github.com/KellyAyomide/learning-journal) |
+| Cybersecurity | [Learning and security labs](https://github.com/KellyAyomide/cybersecurity-projects) |
+| DFIR | [Digital forensic exercises](https://github.com/KellyAyomide/dfir-lab) |
+| Research | [Notes and experiments](https://github.com/KellyAyomide/computer-science-research) |
 
-## My approach
-Study foundations, formulate questions, build experiments, test assumptions and document results honestly.
+My goal is to understand how computer systems work, how to secure them, and how to investigate problems using evidence.
 
-## Currently working toward
-- Reproducible computer science research
-- Practical forensic investigations in authorized laboratories
-- Secure software and machine learning experiments
-- Cross-platform mobile applications
-
-[Portfolio source](https://github.com/KellyAyomide/myweb)
+*Learning, researching and building — one project at a time.*
