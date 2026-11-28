@@ -1,6 +1,6 @@
 # Hi, I'm Kelly Ayomide
 
-**Computer Science Graduate | Educator | Consultant**
+**Computer Scientist | Cyber Security | Educator | Consultant**
 
 ## My mission
 Protecting human privacy, digital identity and information security in the age of artificial intelligence through research, education and cybersecurity.
